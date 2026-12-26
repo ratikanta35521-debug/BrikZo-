@@ -1,0 +1,6 @@
+{
+  "name": "BrikZo",
+  "description": "Free Fire & BGMI esports tournament arena with live match lobbies, Room ID & Password delivery, coin wallet, UPI deposits/withdrawals, leaderboard, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
